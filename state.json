@@ -1,8 +1,8 @@
 {
   "failure_episode": "2026-10-17T18:57:00.910785+03:00",
-  "failure_streak": 502,
+  "failure_streak": 503,
   "last_failure": {
-    "at": "2026-12-30T21:08:24.645596+03:00",
+    "at": "2026-12-31T00:06:58.663101+03:00",
     "error": "Public calendar inspection failed (ValueError): Booking page HTTP 429"
   },
   "last_success_at": "2026-10-17T18:02:35.736868+03:00",
